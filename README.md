@@ -11,7 +11,10 @@ Get the latest `NotchIsland-<version>.zip` from the **[Releases](../../releases)
 
 ## Install
 1. Unzip the file and drag **NotchIsland.app** into your **Applications** folder.
-2. The app is not signed by Apple (no paid developer account yet), so the first time: **right-click the app → Open → Open**.
+2. The app is not signed by Apple (no paid developer account yet), so macOS blocks it the first time:
+   - **macOS 15 (Sequoia) or newer:** open the app once and close the warning. Then go to **System Settings → Privacy & Security**, scroll down and click **Open Anyway**.
+   - **macOS 13 and 14:** **right-click the app → Open → Open**.
+
    If macOS still refuses, run this once in Terminal:
    `xattr -dr com.apple.quarantine /Applications/NotchIsland.app`
 3. Hover over the top-center of your screen. The capsule icon in the menu bar has **Start at login**, snippet and shortcut editors, and Quit.
