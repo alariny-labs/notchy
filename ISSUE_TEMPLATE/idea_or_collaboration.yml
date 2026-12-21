@@ -1,0 +1,14 @@
+name: Idea or collaboration
+description: A feature idea, a new tool you would like, or a collaboration proposal.
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea or proposal
+    validations: { required: true }
+  - type: input
+    id: contact
+    attributes:
+      label: How can I reach you? (optional)
+      description: This issue is public. Do not post private details; you can use https://yahya.alariny.org/ instead.

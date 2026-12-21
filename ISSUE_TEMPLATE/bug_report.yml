@@ -1,0 +1,30 @@
+name: Bug or "works on my Mac" report
+description: Something broke, or tell me it works on your model.
+labels: [bug]
+body:
+  - type: input
+    id: mac
+    attributes:
+      label: Mac model and chip
+      placeholder: "MacBook Air M2, 2022"
+    validations: { required: true }
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "15.4"
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: NotchIsland version
+      placeholder: "1.0.0"
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
